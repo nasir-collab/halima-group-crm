@@ -203,11 +203,11 @@ export function AppLayout() {
       {/* Brand Header */}
       <div className="h-16 px-3.5 flex items-center justify-between border-b border-[#262B38] shrink-0">
         {!sidebarCollapsed ? (
-          <Link to={roleMeta.defaultRoute} className="flex items-center gap-2.5 overflow-hidden">
+          <Link to={roleMeta.defaultRoute} className="flex items-center gap-2.5 overflow-hidden py-1">
             <img
               src="/assets/brand/halima-logo-white.png"
               alt="Halima Group"
-              className="h-9 w-auto object-contain"
+              className="h-10 w-auto object-contain"
             />
           </Link>
         ) : (

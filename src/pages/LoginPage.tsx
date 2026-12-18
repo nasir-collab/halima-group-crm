@@ -45,15 +45,15 @@ export function LoginPage() {
         <div className="absolute -right-24 -top-24 w-80 h-80 rounded-full bg-white/5 blur-2xl pointer-events-none" />
         <div className="absolute -left-20 -bottom-20 w-72 h-72 rounded-full bg-black/15 blur-2xl pointer-events-none" />
 
-        <div className="relative z-10 flex items-center justify-between">
-          <div className="bg-white rounded-xl px-3.5 py-2 shadow-lg inline-flex items-center">
+        <div className="relative z-10 flex items-center justify-between gap-3">
+          <div className="bg-white rounded-2xl px-5 py-3 shadow-xl border border-white/60 inline-flex items-center">
             <img
               src="/assets/brand/halima-logo-original.png"
               alt="Halima Group"
-              className="h-10 w-auto object-contain"
+              className="h-12 sm:h-14 w-auto object-contain"
             />
           </div>
-          <span className="text-[11px] font-semibold uppercase tracking-widest bg-white/15 px-3 py-1 rounded-full border border-white/20">
+          <span className="text-[11px] font-semibold uppercase tracking-widest bg-white/15 px-3 py-1.5 rounded-full border border-white/20">
             Bangladesh Distribution ERP
           </span>
         </div>
